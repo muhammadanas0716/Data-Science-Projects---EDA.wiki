@@ -1,0 +1,1 @@
+This may not be the best EDA out of these projects here, but should do the trick. The main purpose of this dataset was to get my hands dirty regarding Data Cleaning and I was able to do so. Hopefully the next project will be much much better - containing many more and improved visualisations!

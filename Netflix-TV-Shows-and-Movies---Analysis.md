@@ -1,0 +1,1 @@
+My favourite most project ever. I did this as a part of Certification by [Jovain](https://jovian.ai/learn/data-analysis-with-python-zero-to-pandas). I learned a lot from it, like A LOT. I used many plots, purely from matplotlib. It was really a decent project, which took me around 3 days to complete but totally worth it!

@@ -1,0 +1,1 @@
+This dataset has been sources from [Kaggle](https://www.kaggle.com/datasets/shubhambathwal/flight-price-prediction), all about flight prices. I did a very comprehensive EDA on it. It was fun as I learned many new plots and explored!!

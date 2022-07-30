@@ -1,5 +1,5 @@
 # About ME
-Hey, it's me, Anas! I hope you like the project(s), I'm sure you will. A huge shoutout to @AbhishekD15 for creating this wiki.
+Hey, it's me, Anas! I hope you like the project(s), I'm sure you will. A huge shoutout to [@AbhishekD15](https://github.com/AbhishekD15) for creating this wiki.
 
 Here you'll find the project details regarding every folder, the source, and some of the details about why I did this project.
 

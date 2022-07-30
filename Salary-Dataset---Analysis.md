@@ -1,0 +1,1 @@
+It was an awesome project, truely loved it. It was regarding some salaries of devs in India. It was a small dataset, yet you could do so much! Check it out to see what I did!

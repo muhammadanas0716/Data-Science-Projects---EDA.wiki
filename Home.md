@@ -5,7 +5,7 @@ This wiki contains all the documentation related to this project.
 
 ## Contents
 
-1. Flights Prices - Analysis
+1. [[Flights Prices - Analysis]]
 
 2. Salary Dataset - Analysis
 

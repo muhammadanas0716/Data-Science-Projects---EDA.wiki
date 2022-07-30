@@ -1,0 +1,2 @@
+ I thought, I should do some EDA on this dataset. First due to it's popualrity and secondly to pratice EDA on a very small dataset, as such as this one. This was a slighly diffcult project, due to it's sheer simplicity. It's kinda hard to figure out what to plot, but I luckily figured out a lot of things to plot; this helped me figure out hidden patterns between the dataset. I also learned to use many new plots like KDE plot, Box plots and many many more! Check it out, you just might learn something new.
+
